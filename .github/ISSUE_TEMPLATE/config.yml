@@ -1,0 +1,11 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Ask a Question
+    url: https://github.com/FlareAgency/flareapps/discussions/new?category=q-a
+    about: Ask questions and get help from the community
+  - name: Share an Idea
+    url: https://github.com/FlareAgency/flareapps/discussions/new?category=ideas
+    about: Share ideas for new features or improvements
+  - name: Flare Agency Website
+    url: https://flare.works
+    about: Visit our main website

@@ -1,0 +1,80 @@
+name: Feature Request
+description: Suggest a new feature or enhancement for FlareApps
+title: "[Feature]: "
+labels: ["enhancement", "triage"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for suggesting a feature! Your ideas help make FlareApps better for everyone.
+
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem or motivation
+      description: Is your feature request related to a problem? Please describe.
+      placeholder: I'm always frustrated when...
+    validations:
+      required: true
+
+  - type: textarea
+    id: solution
+    attributes:
+      label: Proposed solution
+      description: Describe the solution you'd like to see.
+      placeholder: I would like FlareApps to...
+    validations:
+      required: true
+
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Alternatives considered
+      description: Describe any alternative solutions or features you've considered.
+      placeholder: I also thought about...
+
+  - type: dropdown
+    id: area
+    attributes:
+      label: Feature area
+      description: Which part of FlareApps does this relate to?
+      options:
+        - Personal Space (Individual)
+        - Social Space (Collaboration)
+        - Economic Space (Business)
+        - Navigation & UI
+        - Notifications
+        - Settings & Preferences
+        - Mobile Experience
+        - API & Integrations
+        - Other
+    validations:
+      required: true
+
+  - type: dropdown
+    id: priority
+    attributes:
+      label: Priority for you
+      description: How important is this feature to you?
+      options:
+        - Nice to have
+        - Would improve my workflow
+        - Important for my use case
+        - Critical - blocking my usage
+    validations:
+      required: true
+
+  - type: textarea
+    id: mockups
+    attributes:
+      label: Mockups or examples
+      description: If you have any mockups, screenshots of similar features elsewhere, or visual ideas, share them here.
+      placeholder: Drag and drop images here...
+
+  - type: checkboxes
+    id: terms
+    attributes:
+      label: Confirmation
+      options:
+        - label: I have searched existing issues and discussions to ensure this feature has not already been requested.
+          required: true
