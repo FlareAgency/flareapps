@@ -108,6 +108,23 @@ gh issue edit ISSUE_NUMBER --add-label "bug" --repo FlareAgency/flareapps
 gh issue close ISSUE_NUMBER --comment "Fixed in v1.0.1" --repo FlareAgency/flareapps
 ```
 
+## Repository Security Configuration
+
+Settings hardened on January 28, 2026:
+
+| Setting | Value | Notes |
+|---------|-------|-------|
+| **Visibility** | Public | Cannot disable forking on public repos (GitHub limitation) |
+| **Projects** | Disabled | Not needed for community repo |
+| **Merge Strategy** | Squash only | Merge commit and rebase merge disabled (GitHub requires at least one) |
+| **Branch Protection (`main`)** | Enabled | Push restrictions, no force push, no branch deletion |
+| **Push Access** | Org admins only | Empty restrictions array = org owners only |
+| **Pull Requests** | Cannot be fully disabled | Non-org members cannot merge (branch protection enforces) |
+
+**Key limitation**: GitHub does not allow disabling forking on public repositories. PRs from forks can be created but cannot be merged by non-org members due to branch protection rules.
+
+---
+
 ## Future Development
 
 When public API is available, this repo will also contain:
