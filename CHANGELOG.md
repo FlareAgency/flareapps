@@ -8,6 +8,14 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ## [Unreleased]
 
 ### Added
+- **Security tab** in Account Profiles — manage your account security in one place
+  - Two-factor authentication (TOTP) with QR code setup wizard and backup codes
+  - View and revoke active sessions across devices
+  - Manage trusted devices for MFA skip
+  - Security event timeline with category filters and suspicious activity highlighting
+- **Data & Privacy tab** in Account Profiles — control your personal data
+  - Export all your data as a JSON file (GDPR data portability)
+  - Request account deletion with 30-day grace period and cancellation option
 - Public feedback repository for issue tracking and feature requests
 - GitHub Discussions for community engagement
 
