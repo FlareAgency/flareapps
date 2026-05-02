@@ -8,6 +8,13 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ## [Unreleased]
 
 ### Added
+- **Communication panel** in Personal and Business workspaces — real-time conversations alongside your work
+  - Channels for topic-based team chat, Direct Messages for one-on-one and small groups, and topical Threads
+  - Live typing indicators and read receipts via WebSocket
+  - Member list with role badges (Owner, Moderator, Member, Viewer, Guest, Aria)
+  - Workspace-aware: each workspace has its own conversation context
+  - Privacy: conversations marked Private stay between members; your personal conversations stay personal even if your organization pays for the workspace
+  - Existing workspaces can opt in via the "Upgrade to template v5" action in the workspace switcher
 - **Security tab** in Account Profiles — manage your account security in one place
   - Two-factor authentication (TOTP) with QR code setup wizard and backup codes
   - View and revoke active sessions across devices
