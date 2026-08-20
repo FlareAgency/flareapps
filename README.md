@@ -1,57 +1,66 @@
 # FlareApps
 
-**Enterprise Multi-Tenant SaaS Platform** by [Flare Agency](https://flare.works)
+One system for a small business — in **beta**, at [flareapps.io](https://flareapps.io).
 
 ---
 
 ## About
 
-FlareApps is a comprehensive SaaS platform designed for entrepreneurs, creators, and businesses. It provides tools for personal productivity, social collaboration, and economic growth.
+FlareApps is a single system a small business actually runs on, built for Thailand and used in
+Thai on the phone the owner already carries. It spans three spaces:
 
-## Community & Support
+- **Personal** — your own notes, files, todos and library.
+- **Social** — communities, conversations and shared work.
+- **Economic** — the business itself: what you sell, who buys it, what you owe, and your own
+  website.
 
-This repository serves as the public hub for:
+You do not have to use all three. Most people arrive for one of them.
 
-- **Bug Reports** - [Report an issue](https://github.com/FlareAgency/flareapps/issues/new?template=bug_report.yml)
-- **Feature Requests** - [Suggest a feature](https://github.com/FlareAgency/flareapps/issues/new?template=feature_request.yml)
-- **Discussions** - [Join the conversation](https://github.com/FlareAgency/flareapps/discussions)
-- **API Documentation** - Coming soon
-- **Integration Guides** - Coming soon
+**It is in beta.** The prices on the site are the prices we charge, and every capability we
+list is one the product enforces today — not a plan. What we cannot do yet is written down in
+the same place, at the same size.
 
-## Roadmap
+## What this repository is for
 
-We're building FlareApps in public. Check our [Discussions](https://github.com/FlareAgency/flareapps/discussions/categories/roadmap) for upcoming features and vote on what matters most to you.
+This is the **public** side of FlareApps. There is no application source here.
+
+- **Report a bug** — [open an issue](https://github.com/FlareAgency/flareapps/issues/new/choose)
+- **Ask for something** — [share an idea](https://github.com/FlareAgency/flareapps/discussions/new?category=ideas)
+- **Ask a question** — [Discussions → Q&A](https://github.com/FlareAgency/flareapps/discussions/new?category=q-a)
+- **See what changed** — [CHANGELOG.md](https://github.com/FlareAgency/flareapps/blob/main/CHANGELOG.md)
+
+The changelog is where "what works today" lives. It is the honest list, and it is the one this
+README deliberately does not duplicate — a second feature list is a second thing to keep true.
 
 ## Status
 
-| Service | Status |
-|---------|--------|
-| Web App | [status.flare.works](https://status.flare.works) |
-| API | [status.flare.works](https://status.flare.works) |
+| | |
+|---|---|
+| Platform status | [flareapps.io/status](https://flareapps.io/status) |
 
-## Quick Links
+That page reports **our** systems, not the state of your own shop or website — it says so on the
+page, above the list.
 
-- [FlareApps Web](https://app.flare.works)
-- [Flare Agency](https://flare.works)
-- [Changelog](https://github.com/FlareAgency/flareapps/blob/main/CHANGELOG.md)
+## Quick links
 
-## Developer Resources
+- **The app** — [flareapps.io](https://flareapps.io)
+- **Prices** — [flareapps.io/pricing](https://flareapps.io/pricing)
+- **For restaurants** — [flareapps.io/for/restaurant](https://flareapps.io/for/restaurant)
+- **The thinking behind it** — [flareapps.io/supercitizen](https://flareapps.io/supercitizen)
+- **What changed** — [CHANGELOG.md](https://github.com/FlareAgency/flareapps/blob/main/CHANGELOG.md)
 
-> **Coming Soon**: Public API, webhooks, and integration SDK
+## Developer resources
 
-When available, developer resources will include:
-- REST API documentation
-- Webhook event reference
-- Authentication guides
-- SDK libraries (JavaScript, Python)
-- Integration examples
+**Not yet.** A public API, webhooks and an integration SDK are not shipped and have no date. When
+they exist, they will be listed here — and not before.
 
 ## License
 
-This repository contains public documentation and community resources. The FlareApps application itself is proprietary software owned by Flare Agency.
+This repository holds public documentation and community resources. The FlareApps application is
+proprietary software owned by Flare Agency Co.,Ltd.
 
 ---
 
 <p align="center">
-  <sub>Built with care by <a href="https://flare.works">Flare Agency</a></sub>
+  <sub>Built with care by Flare Agency Co.,Ltd.</sub>
 </p>
