@@ -28,6 +28,7 @@ This is the **public** side of FlareApps. There is no application source here.
 - **Ask for something** — [share an idea](https://github.com/FlareAgency/flareapps/discussions/new?category=ideas)
 - **Ask a question** — [Discussions → Q&A](https://github.com/FlareAgency/flareapps/discussions/new?category=q-a)
 - **See what changed** — [CHANGELOG.md](https://github.com/FlareAgency/flareapps/blob/main/CHANGELOG.md)
+- **Read the privacy policy** — [`legal/`](legal/), the same document the site serves, in Thai and English
 
 The changelog is where "what works today" lives. It is the honest list, and it is the one this
 README deliberately does not duplicate — a second feature list is a second thing to keep true.
@@ -48,6 +49,7 @@ page, above the list.
 - **For restaurants** — [flareapps.io/for/restaurant](https://flareapps.io/for/restaurant)
 - **The thinking behind it** — [flareapps.io/supercitizen](https://flareapps.io/supercitizen)
 - **What changed** — [CHANGELOG.md](https://github.com/FlareAgency/flareapps/blob/main/CHANGELOG.md)
+- **Privacy policy** — [flareapps.io/legal/privacy](https://flareapps.io/legal/privacy), copied here in [`legal/`](legal/)
 
 ## Developer resources
 
