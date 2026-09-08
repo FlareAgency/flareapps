@@ -61,6 +61,13 @@ in the *Not yet* section at the bottom rather than absent.
 
 - During the beta an account can create up to **5 websites**; paid packages carry higher ceilings.
 
+### Running a restaurant
+
+- **A price per head, unlimited** — a sitting priced by the head, with the per-head price and the
+  total for the headcount shown before a guest books. The bill in the shop is not totalled from the
+  headcount, one booking is priced at one rate, and the price reaches a guest only on a booking
+  page — a QR menu site does not carry one.
+
 ### Fixed
 
 - Restaurant tools: the sales-tax note on the restaurant page was wrong about what the product does
