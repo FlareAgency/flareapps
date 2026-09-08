@@ -5,6 +5,20 @@ All notable changes to FlareApps are documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [Beta] — 2026-09-08
+
+**Every line below is something the product enforces today.** Where something is not built, it is
+in the *Not yet* section at the bottom rather than absent.
+
+### Running a restaurant
+
+- **A price per head, unlimited** — a sitting priced by the head, with the per-head price and the
+  total for the headcount shown before a guest books. The bill in the shop is not totalled from the
+  headcount, one booking is priced at one rate, and the price reaches a guest only on a booking
+  page — a QR menu site does not carry one.
+
+---
+
 ## [Beta] — 2026-08-21
 
 FlareApps now has a front door. This entry is about the public pages and the free tools — the
@@ -60,13 +74,6 @@ in the *Not yet* section at the bottom rather than absent.
 ### Websites
 
 - During the beta an account can create up to **5 websites**; paid packages carry higher ceilings.
-
-### Running a restaurant
-
-- **A price per head, unlimited** — a sitting priced by the head, with the per-head price and the
-  total for the headcount shown before a guest books. The bill in the shop is not totalled from the
-  headcount, one booking is priced at one rate, and the price reaches a guest only on a booking
-  page — a QR menu site does not carry one.
 
 ### Fixed
 
