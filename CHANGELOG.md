@@ -157,8 +157,7 @@ lists capabilities and never prices, so the two cannot drift apart.
   [support@flareapps.io](mailto:support@flareapps.io).
 - **A full Thai tax invoice for our own fees.** The receipt you get today comes from the payment
   provider. We do not yet issue a full tax invoice carrying your company name and tax ID, and we
-  do not yet handle withholding-tax certificates. If you need one, write to
-  [support@flareapps.io](mailto:support@flareapps.io).
+  do not yet handle withholding-tax certificates.
 - **A public API, webhooks and an SDK.** Nothing is shipped and nothing is dated.
 - **Languages beyond Thai and English.** The interface is seeded in ten locales, but only Thai
   and English are complete — the other eight are about a third short, and the personal-side
